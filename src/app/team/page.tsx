@@ -20,6 +20,12 @@ export default function Team() {
       desc: "Kossiso Udodi is a machine learning researcher, AI practitioner, and technology innovator with a strong focus on developing AI systems, data infrastructure, and research ecosystems for Africa. Through his work at Electric Sheep Africa, Kossiso has been actively involved in building machine learning solutions, curating large-scale African datasets, advancing AI research, and creating platforms that enable organisations and researchers to leverage data-driven technologies for real-world impact. His work sits at the intersection of artificial intelligence, data science, research, and technology innovation, with a particular emphasis on ensuring that African contexts, datasets, and challenges are represented in the global AI landscape.",
       image: "/kossiso.PNG"
     },
+    {
+      name: "Elizabeth Atekoja",
+      role: "Advisor (Enterprise Transformation & Business Strategy)",
+      desc: "Elizabeth Atekoja is an accomplished Enterprise Transformation and Business Strategy Leader with over 15 years of experience driving organizational change, strategic innovation, and operational excellence across healthcare, financial services, education, and technology sectors in North America. As Principal Consultant at Privy Consulting, she leads complex enterprise-wide initiatives that align business strategy, technology, people, and processes to deliver sustainable growth and measurable outcomes. An entrepreneur with experience building technology-enabled ventures, she holds an Executive MBA alongside CBAP, Certified ScrumMaster (CSM), and Lean Six Sigma Black Belt credentials, and is the author of Leading Digital Transformation: Filtering Through the Maze.",
+      image: "/elizabeth.png"
+    },
 
     // {
     //   name: "Olumide Lala",
